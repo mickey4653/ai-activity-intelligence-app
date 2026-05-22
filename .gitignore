@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment (secrets)
+.env
+.env.local
+.env.example
+.env.production
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Docker volumes
+postgres_data/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Python
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Alembic (keep versions but ignore pycache)
+backend/alembic/__pycache__/
+
+# Package lock (optional — remove this line if you want to track it)
+# package-lock.json
+
+# Misc
+*.bak
+*.tmp
+.cache/
